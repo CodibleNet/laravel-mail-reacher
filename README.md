@@ -14,7 +14,7 @@ Send a welcome email from Laravel Tinker and inspect the rendered HTML in Mail-R
 
 ### 1. Install the transport
 
-This walkthrough was tested with Laravel 12 (PHP 8.2+) and Laravel 13 (PHP 8.3+). For new projects, choose a [Laravel version receiving security fixes](https://laravel.com/docs/13.x/releases#support-policy).
+The `main` branch supports Laravel 12.77+ on PHP 8.2+ and Laravel 13.46+ on PHP 8.3+. Use the latest security patch for your [Laravel release](https://laravel.com/docs/13.x/releases#support-policy).
 
 ```bash
 composer require codiblenet/laravel-mail-reacher
@@ -97,6 +97,7 @@ Run the tests from a clone of this repository.
 
 ```bash
 composer install
+composer audit
 composer test
 ```
 
